@@ -1,0 +1,8 @@
+name = "calendar-app"
+main = "src/index.ts"
+compatibility_date = "2024-05-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "calendar-db"
+database_id = "YOUR_DATABASE_ID"
